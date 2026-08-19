@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BloodLegensMC | Admin</title><meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="style.css"></head><body>
+<header class="hero subhero"><img class="banner" src="https://bannervg.edgeone.dev/file.png" alt="BloodLegensMC banner"><div class="heroShade"></div><nav><a href="home.html" class="brand"><img class="siteLogo" src="https://severlogi.edgeone.dev/file.png" alt="logo"><b>BloodLegensMC</b></a><div class="navlinks"><a href="home.html">Home</a><a href="announcements.html">Announcements</a><button id="loginBtn">Google Login</button><span id="navUser" class="navUser" style="display:none"></span><a id="adminNavLink" href="admin.html" class="adminLink adminNavLink">⚙ Admin</a></div></nav><div class="heroContent"><p class="eyebrow">⚔ ADMIN ONLY ⚔</p><h1>ADMIN</h1><p>Post a new announcement.</p></div></header>
+<main>
+<section class="section">
+<div id="pwGate" class="adminGate">
+<p>Enter admin password to continue.</p>
+<input id="pwInput" type="password" maxlength="40" placeholder="Password" style="margin-top:14px">
+<button id="pwBtn" class="btn primary full" style="margin-top:14px">Unlock</button>
+<p id="pwMsg" class="status"></p>
+</div>
+<div id="adminContent" style="display:none">
+<p id="adminAccountNote" class="status" style="margin-bottom:16px"></p>
+<div id="adminPanel" class="adminPanel">
+<label for="annTitle">Title</label><input id="annTitle" maxlength="80" placeholder="e.g. Server Maintenance">
+<label for="annImageUrl" style="margin-top:16px">Image URL (optional — must be a direct image link ending in .jpg/.png/.webp)</label><input id="annImageUrl" maxlength="500" placeholder="https://your-image-host.com/image.png">
+<label for="annText" style="margin-top:16px">Message</label><textarea id="annText" maxlength="1000" placeholder="Write the announcement..."></textarea>
+<button id="postBtn" class="btn primary full" style="margin-top:14px">Post Announcement</button>
+<p id="postMsg" class="status"></p>
+</div>
+<div class="adminPanel" style="margin-top:20px">
+<h3 style="margin:0 0 14px;font-family:Orbitron">Manage Announcements</h3>
+<div id="manageList"><p class="muted">Loading…</p></div>
+</div>
+<div class="adminPanel" style="margin-top:20px">
+<h3 style="margin:0 0 14px;font-family:Orbitron">Site Settings</h3>
+<label for="settJavaIp">Java IP</label><input id="settJavaIp" maxlength="100" placeholder="play.example.net">
+<label for="settBedrockIp" style="margin-top:16px">Bedrock IP</label><input id="settBedrockIp" maxlength="100" placeholder="play.example.net">
+<label for="settPort" style="margin-top:16px">Port</label><input id="settPort" maxlength="20" placeholder="19132">
+<button id="saveSettingsBtn" class="btn primary full" style="margin-top:14px">Save Settings</button>
+<p id="settingsMsg" class="status"></p>
+</div>
+<div class="adminPanel" style="margin-top:20px">
+<h3 style="margin:0 0 14px;font-family:Orbitron">Logo &amp; Photos</h3>
+<label for="settBackground">Background/Banner Photo URL</label><input id="settBackground" maxlength="500" placeholder="https://your-image-host.com/banner.png">
+<label for="settLogo" style="margin-top:16px">Site Logo URL (nav + footer)</label><input id="settLogo" maxlength="500" placeholder="https://your-image-host.com/logo.png">
+<label for="settGhostPhoto" style="margin-top:16px">Contact: Ghost Editz Photo URL</label><input id="settGhostPhoto" maxlength="500" placeholder="https://your-image-host.com/ghost.png">
+<label for="settDexterPhoto" style="margin-top:16px">Contact: Dexter Photo URL</label><input id="settDexterPhoto" maxlength="500" placeholder="https://your-image-host.com/dexter.png">
+<button id="saveLogosBtn" class="btn primary full" style="margin-top:14px">Save Logos & Photos</button>
+<p id="logosMsg" class="status"></p>
+</div>
+<div class="adminPanel" style="margin-top:20px">
+<h3 style="margin:0 0 14px;font-family:Orbitron">Page Texts</h3>
+<label for="settContactNote">Contact Page Note (optional)</label><textarea id="settContactNote" maxlength="300" placeholder="Extra note shown above the contact cards..."></textarea>
+<label for="settSubHome" style="margin-top:16px">Home page tagline</label><input id="settSubHome" maxlength="120">
+<label for="settSubVote" style="margin-top:16px">Vote page tagline</label><input id="settSubVote" maxlength="120">
+<label for="settSubCommunity" style="margin-top:16px">Community page tagline</label><input id="settSubCommunity" maxlength="120">
+<label for="settSubAnnouncements" style="margin-top:16px">Announcements page tagline</label><input id="settSubAnnouncements" maxlength="120">
+<label for="settSubContact" style="margin-top:16px">Contact page tagline</label><input id="settSubContact" maxlength="120">
+<button id="saveTextsBtn" class="btn primary full" style="margin-top:14px">Save Page Texts</button>
+<p id="textsMsg" class="status"></p>
+</div>
+<div class="adminPanel" style="margin-top:20px">
+<h3 style="margin:0 0 14px;font-family:Orbitron">Add Contact</h3>
+<label for="contactName">Name</label><input id="contactName" maxlength="60" placeholder="e.g. Support Team">
+<label for="contactPhotoUrl" style="margin-top:16px">Photo URL (direct image link)</label><input id="contactPhotoUrl" maxlength="500" placeholder="https://your-image-host.com/photo.png">
+<label for="contactSubtitle" style="margin-top:16px">Subtitle</label><input id="contactSubtitle" maxlength="80" placeholder="e.g. Message on WhatsApp">
+<label for="contactLink" style="margin-top:16px">Link (opens when photo is tapped)</label><input id="contactLink" maxlength="500" placeholder="https://wa.me/94xxxxxxxxx">
+<button id="addContactBtn" class="btn primary full" style="margin-top:14px">Add Contact</button>
+<p id="addContactMsg" class="status"></p>
+</div>
+<div class="adminPanel" style="margin-top:20px">
+<h3 style="margin:0 0 14px;font-family:Orbitron">Manage Contacts</h3>
+<div id="manageContactsList"><p class="muted">Loading…</p></div>
+</div>
+</div>
+</section>
+</main><footer><img class="siteLogo" src="https://severlogi.edgeone.dev/file.png" alt="logo"><span>© 2026 BloodLegensMC</span><span>Built for the community ⚔</span></footer>
+<script type="module" src="app.js"></script><nav class="bottomNav"><a href="home.html" class="bnItem BN_HOME"><span>🏠</span><small>Home</small></a><a href="vote.html" class="bnItem BN_VOTE"><span>⭐</span><small>Vote</small></a><a href="community.html" class="bnItem BN_COMMUNITY"><span>💬</span><small>Chat</small></a><a href="announcements.html" class="bnItem BN_ANN"><span>📢</span><small>News</small></a><a href="contact.html" class="bnItem BN_CONTACT"><span>📞</span><small>Contact</small></a><a href="admin.html" id="bnAdmin" class="bnItem adminNavLink active"><span>⚙</span><small>Admin</small></a></nav></body></html>
